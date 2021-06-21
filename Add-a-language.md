@@ -1,4 +1,3 @@
-1. Copy and paste the lang/en.php file, rename the file with the initials of your language (example: French --> fr.php).
-2. Modify the texts (what is between the quotes, not the name of the variables).
-3. Go to the "config" table in your database.
-4. Edit the line "lang" with the initials of the desired language (so "fr" for our example).
+1. Install the CMS and its database (by reading the installation tutorial).
+2. Log in to your database and go to your "lang" table.
+3. Insert a new data, in id you put the initials of your language (example: fr for French) and in each of the other columns you put the translation in your language (you can base yourself on English to have the texts by default).
